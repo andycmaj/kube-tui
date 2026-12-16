@@ -31,5 +31,12 @@
     "@types/node": "25.2.0",
     "prettier": "3.8.1",
     "typescript": "5.9.3"
+  },
+  "overrides": {
+    "@babel/core": "^7.29.6",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8",
+    "seroval": "~1.6.12",
+    "seroval-plugins": "~1.6.8"
   }
 }
